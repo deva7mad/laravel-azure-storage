@@ -1,5 +1,9 @@
 # laravel-azure-storage
 
+> [!WARNING]
+> **This package is abandoned and no longer maintained.** It only supports Laravel 8 and older and is built on Microsoft's retired `microsoft/azure-storage-blob` SDK.
+> Use [`azure-oss/storage-blob-laravel`](https://github.com/php-oss-for-azure/azure-storage-blob-laravel-php) instead. It supports Laravel 10–13.
+
 [![Latest Version](https://img.shields.io/packagist/v/deva7mad/laravel-azure-storage?label=version)](https://packagist.org/packages/deva7mad/laravel-azure-storage)
 [![Installs](https://img.shields.io/packagist/dt/deva7mad/laravel-azure-storage?label=installs)](https://packagist.org/packages/deva7mad/laravel-azure-storage/stats)
 [![License](https://img.shields.io/packagist/l/deva7mad/laravel-azure-storage)](LICENSE)
