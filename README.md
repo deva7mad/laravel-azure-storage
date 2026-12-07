@@ -1,6 +1,8 @@
 # laravel-azure-storage
-[![Build Status](https://travis-ci.org/deva7mad/laravel-azure-storage.svg?branch=master)](https://travis-ci.org/deva7mad/laravel-azure-storage)
-[![Coverage Status](https://coveralls.io/repos/github/deva7mad/laravel-azure-storage/badge.svg?branch=master)](https://coveralls.io/github/deva7mad/laravel-azure-storage?branch=master)
+
+[![Latest Version](https://img.shields.io/packagist/v/deva7mad/laravel-azure-storage?label=version)](https://packagist.org/packages/deva7mad/laravel-azure-storage)
+[![Installs](https://img.shields.io/packagist/dt/deva7mad/laravel-azure-storage?label=installs)](https://packagist.org/packages/deva7mad/laravel-azure-storage/stats)
+[![License](https://img.shields.io/packagist/l/deva7mad/laravel-azure-storage)](LICENSE)
 
 Microsoft Azure Blob Storage integration for Laravel's Storage API.
 
